@@ -11,7 +11,7 @@
   <a href="https://linkedin.com/in/yohan-octora-ramadhani-1308002b3">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/octoramadhan">
+  <a href="https://instagram.com/octoramadhan_">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="mailto:yohanoctora04@gmail.com">
